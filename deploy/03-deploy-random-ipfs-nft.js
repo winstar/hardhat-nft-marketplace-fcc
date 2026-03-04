@@ -81,7 +81,7 @@ module.exports = async ({ getNamedAccounts, deployments }) => {
 }
 
 async function handleTokenUris() {
-    // Check out https://github.com/PatrickAlphaC/nft-mix for a pythonic version of uploading
+    // Check out https://github.com/winstar/nft-mix for a pythonic version of uploading
     // to the raw IPFS-daemon from https://docs.ipfs.io/how-to/command-line-quick-start/
     // You could also look at pinata https://www.pinata.cloud/
     const tokenUris = []
